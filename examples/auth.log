@@ -1,0 +1,27 @@
+# Synthetic lab data only. All accounts are invented and all addresses are
+# from the RFC 5737 documentation ranges (192.0.2.0/24, 198.51.100.0/24,
+# 203.0.113.0/24). Nothing here is captured from a real system.
+# Story: brute force against alice, then a success; password spraying
+# against six accounts; alice then succeeds from a second source; finally
+# sudo use, a root session, a new user and a privileged group change.
+2026-01-15T09:00:00Z lab-host sshd[1001]: Accepted password for alice from 192.0.2.10 port 51001 ssh2
+2026-01-15T10:00:00Z lab-host sshd[1010]: Failed password for alice from 203.0.113.10 port 51110 ssh2
+2026-01-15T10:01:00Z lab-host sshd[1011]: Failed password for alice from 203.0.113.10 port 51111 ssh2
+2026-01-15T10:02:00Z lab-host sshd[1012]: Failed password for alice from 203.0.113.10 port 51112 ssh2
+2026-01-15T10:03:00Z lab-host sshd[1013]: Failed password for alice from 203.0.113.10 port 51113 ssh2
+2026-01-15T10:04:00Z lab-host sshd[1014]: Failed password for alice from 203.0.113.10 port 51114 ssh2
+2026-01-15T10:05:00Z lab-host sshd[1015]: Failed password for alice from 203.0.113.10 port 51115 ssh2
+2026-01-15T10:06:00Z lab-host sshd[1016]: Accepted password for alice from 203.0.113.10 port 51116 ssh2
+2026-01-15T10:10:00Z lab-host sshd[1020]: Failed password for bob from 198.51.100.25 port 51220 ssh2
+2026-01-15T10:11:00Z lab-host sshd[1021]: Failed password for carol from 198.51.100.25 port 51221 ssh2
+2026-01-15T10:12:00Z lab-host sshd[1022]: Failed password for dave from 198.51.100.25 port 51222 ssh2
+2026-01-15T10:13:00Z lab-host sshd[1023]: Failed password for erin from 198.51.100.25 port 51223 ssh2
+2026-01-15T10:14:00Z lab-host sshd[1024]: Failed password for frank from 198.51.100.25 port 51224 ssh2
+2026-01-15T10:15:00Z lab-host sshd[1025]: Failed password for grace from 198.51.100.25 port 51225 ssh2
+2026-01-15T10:20:00Z lab-host sshd[1030]: Accepted password for alice from 192.0.2.55 port 51330 ssh2
+2026-01-15T10:25:00Z lab-host sudo[1040]: alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+2026-01-15T10:26:00Z lab-host sudo[1041]: pam_unix(sudo:session): session opened for user root(uid=0) by alice(uid=1000)
+2026-01-15T10:30:00Z lab-host useradd[1050]: new user: name=backupadmin, UID=1005, GID=1005, home=/home/backupadmin, shell=/bin/bash
+2026-01-15T10:31:00Z lab-host usermod[1051]: add 'backupadmin' to group 'sudo'
+2026-01-15T10:35:00Z lab-host sshd[1060]: Failed password for invalid user mallory from 203.0.113.99 port 51460 ssh2
+2026-01-15T10:40:00Z lab-host CRON[1070]: (root) CMD (run-parts /etc/cron.hourly)

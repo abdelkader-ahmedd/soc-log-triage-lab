@@ -1,0 +1,59 @@
+[
+    {
+        "event_type": "login_failed",
+        "host": "lab-host",
+        "service": "sshd",
+        "src_ip": "203.0.113.50",
+        "timestamp": "2026-01-15T11:00:00Z",
+        "username": "svc-backup"
+    },
+    {
+        "event_type": "login_failed",
+        "host": "lab-host",
+        "service": "sshd",
+        "src_ip": "203.0.113.50",
+        "timestamp": "2026-01-15T11:01:00Z",
+        "username": "svc-backup"
+    },
+    {
+        "event_type": "login_failed",
+        "host": "lab-host",
+        "service": "sshd",
+        "src_ip": "203.0.113.50",
+        "timestamp": "2026-01-15T11:02:00Z",
+        "username": "svc-backup"
+    },
+    {
+        "event_type": "login_failed",
+        "host": "lab-host",
+        "service": "sshd",
+        "src_ip": "203.0.113.50",
+        "timestamp": "2026-01-15T11:03:00Z",
+        "username": "svc-backup"
+    },
+    {
+        "event_type": "login_failed",
+        "host": "lab-host",
+        "service": "sshd",
+        "src_ip": "203.0.113.50",
+        "timestamp": "2026-01-15T11:04:00Z",
+        "username": "svc-backup"
+    },
+    {
+        "event_type": "login_success",
+        "host": "lab-host",
+        "service": "sshd",
+        "src_ip": "203.0.113.50",
+        "timestamp": "2026-01-15T11:05:00Z",
+        "username": "svc-backup"
+    },
+    {
+        "actor": "svc-backup",
+        "command": "/usr/bin/systemctl restart backup-agent",
+        "event_type": "sudo_command",
+        "host": "lab-host",
+        "service": "sudo",
+        "timestamp": "2026-01-15T11:20:00Z",
+        "user": "root"
+    }
+]

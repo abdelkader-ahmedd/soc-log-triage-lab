@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soc-log-triage-lab"
+version = "0.1.0"
+description = "Defensive triage of Linux auth logs and JSON authentication events: brute force, password spraying, success-after-failures, rapid source changes, privilege signals."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Abdelkader Ahmed" }]
+keywords = ["soc", "log-analysis", "detection", "mitre-attack", "triage"]
+dependencies = []
+
+[project.scripts]
+soc-log-triage = "soc_log_triage.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/abdelkader-ahmedd/soc-log-triage-lab"
+
+[tool.setuptools.packages.find]
+where = ["src"]
